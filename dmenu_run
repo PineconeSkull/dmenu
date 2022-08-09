@@ -1,7 +1,5 @@
 #!/bin/sh
 
-overridedir="${XDG_CONFIG_HOME:-"$HOME/.config"}/dmenu/run/override"
-
-[ -e "$overridedir" ] && export PATH="$overridedir:$PATH"
+[ -e "$DMENU_OVERRIDE_DIR" ] && export PATH="$DMENU_OVERRIDE_DIR:$PATH"
 
 dmenu_path | dmenu "$@" | ${SHELL:-"/bin/sh"} &
