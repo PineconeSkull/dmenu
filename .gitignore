@@ -1,4 +1,5 @@
-dwm
+dmenu
+stest
 *.o
 config.h
 *.diff
